@@ -1,0 +1,39 @@
+# env
+.env
+.env.local
+*.local
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# node
+node_modules/
+.next/
+out/
+dist/
+*.tsbuildinfo
+
+# data (local-FS storage backend)
+backend/data/
+data/
+
+# logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# os
+.DS_Store
+Thumbs.db
+
+# knowledge (don't commit raw PDFs by default)
+knowledge/*.pdf
+knowledge/*.txt
+knowledge/*.html
+knowledge/*.md
+!knowledge/README.md
